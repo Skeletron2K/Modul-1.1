@@ -1,0 +1,8 @@
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\bin\Debug\Задание 1.1.5.exe.config
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\bin\Debug\Задание 1.1.5.exe
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\bin\Debug\Задание 1.1.5.pdb
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\obj\Debug\Задание 1.1.5.csproj.AssemblyReference.cache
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\obj\Debug\Задание 1.1.5.csproj.SuggestedBindingRedirects.cache
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\obj\Debug\Задание 1.1.5.csproj.CoreCompileInputs.cache
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\obj\Debug\Задание 1.1.5.exe
+G:\Programing\Arbaiten MVS\Задание 1.1.5\Задание 1.1.5\obj\Debug\Задание 1.1.5.pdb
